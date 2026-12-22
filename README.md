@@ -50,6 +50,11 @@ sharpest edge reads up to about 4 % low.
 
 ## Results
 
+![Imatest result, default sharpness, right edge](figures/imatest_default_right_edge.png)
+
+*Imatest Rescharts result for default sharpness, right edge (capture 01). Black is luminance, red and
+blue are the colour channels.*
+
 Table 1 compares both tools on capture 01 of each setting with identical ROIs. Values are in
 cycles/pixel. The 10–90 % rise distances agree within 2 % and the edge angles within 0.1°.
 
