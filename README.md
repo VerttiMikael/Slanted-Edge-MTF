@@ -1,3 +1,5 @@
+# Slanted-edge MTF: manual ISO 12233 implementation vs Imatest
+
 I measured the sharpness of an Elgato Facecam webcam with the slanted-edge method of ISO 12233,
 implemented the measurement in Python and compared it with Imatest Master on the same images and
 regions of interest. Varying the camera's sharpness setting separates the contribution of the
